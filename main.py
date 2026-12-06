@@ -1,21 +1,19 @@
 """Viral AI One-Line Jokes entry.
 
 Writes one original one-line joke to entry.txt in the output
-directory. The placeholder line below is the infra-proof version:
-it sets up a request to an AI, then lands the punchline on the
-AI's own delay, so the setup and the twist share one breath.
-The locked contest line replaces it after the candidate duels,
-in a later revision of this same file.
+directory. The line builds the narrator up as the teacher, then
+the last short sentence reverses who actually holds the skill,
+so the setup, the turn, and the landing share one breath.
 """
 
 import os
 
-# Placeholder v0 (infra proof only, replaced by the locked line):
-# an AI asked for a joke about procrastination answers with the
-# procrastination itself, which keeps the twist inside one line.
+# Locked contest line: three short beats, the last one flips the
+# narrator from instructor to the one who failed, and the reveal
+# lands on the final word with nothing after it.
 JOKE = (
-    "I asked my AI for a one-line joke about procrastination, "
-    "and it promised to write one tomorrow."
+    "I taught my brother to drive. He passed first try. "
+    "I failed the refresher course."
 )
 
 
