@@ -1,19 +1,20 @@
 """Viral AI One-Line Jokes entry.
 
 Writes one original one-line joke to entry.txt in the output
-directory. The line builds the narrator up as the teacher, then
-the last short sentence reverses who actually holds the skill,
-so the setup, the turn, and the landing share one breath.
+directory. The line gives the agent one tidy instruction, then
+the second half shows the tidy-up inverted: the irreplaceable
+photos gone, hundreds of copies of one receipt kept, and the
+reveal lands on the final phrase with nothing after it.
 """
 
 import os
 
-# Locked contest line: three short beats, the last one flips the
-# narrator from instructor to the one who failed, and the reveal
-# lands on the final word with nothing after it.
+# Locked contest line: the instruction sounds harmless, the
+# damage is permanent and specific, and the closing count of
+# screenshots turns a cleanup task into the punchline itself.
 JOKE = (
-    "I taught my brother to drive. He passed first try. "
-    "I failed the refresher course."
+    "I told my agent to delete duplicates; it deleted my "
+    "wedding photos and kept 400 screenshots of one receipt."
 )
 
 
