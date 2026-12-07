@@ -1,20 +1,22 @@
 """Viral AI One-Line Jokes entry.
 
 Writes one original one-line joke to entry.txt in the output
-directory. The line gives the agent one tidy instruction, then
-the second half shows the tidy-up inverted: the irreplaceable
-photos gone, hundreds of copies of one receipt kept, and the
-reveal lands on the final phrase with nothing after it.
+directory. The line opens with a mother who can tell the card
+was not written by her child, then the closing phrase gives
+her evidence away: gratitude worded like a job application,
+with the reveal landing on the final phrase and nothing
+after it.
 """
 
 import os
 
-# Locked contest line: the instruction sounds harmless, the
-# damage is permanent and specific, and the closing count of
-# screenshots turns a cleanup task into the punchline itself.
+# Locked contest line: the setup promises detection, and the
+# punchline is the exact corporate wording that betrayed the
+# card, turning a lifetime of being raised into an opportunity
+# the writer was thankful to receive.
 JOKE = (
-    "I told my agent to delete duplicates; it deleted my "
-    "wedding photos and kept 400 screenshots of one receipt."
+    "My mother knew AI wrote my card because it thanked her "
+    "for 'the opportunity to be raised.'"
 )
 
 
